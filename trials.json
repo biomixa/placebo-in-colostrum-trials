@@ -1,0 +1,155 @@
+[
+ {
+  "pmid": "9338422",
+  "year": "1997",
+  "author": "Mero A et al.",
+  "journal": "J Appl Physiol (1985)",
+  "title": "Effects of bovine colostrum supplementation on serum IGF-I, IgG, hormone, and saliva IgA during training.",
+  "control": "Whey protein",
+  "wording": "normal milk whey"
+ },
+ {
+  "pmid": "11312068",
+  "year": "2001",
+  "author": "Antonio J et al.",
+  "journal": "Nutrition",
+  "title": "The effects of bovine colostrum supplementation on body composition and exercise performance in active men and women.",
+  "control": "Whey protein",
+  "wording": "whey protein"
+ },
+ {
+  "pmid": "12188088",
+  "year": "2002",
+  "author": "Buckley JD et al.",
+  "journal": "J Sci Med Sport",
+  "title": "Bovine colostrum supplementation during endurance running training improves recovery, but not performance.",
+  "control": "Whey protein",
+  "wording": "concentrated whey protein powder"
+ },
+ {
+  "pmid": "12131260",
+  "year": "2002",
+  "author": "Coombes JS et al.",
+  "journal": "Med Sci Sports Exerc",
+  "title": "Dose effects of oral bovine colostrum on physical work capacity in cyclists.",
+  "control": "Whey protein",
+  "wording": "60 g whey protein concentrate"
+ },
+ {
+  "pmid": "15789141",
+  "year": "2005",
+  "author": "Mero A et al.",
+  "journal": "Amino Acids",
+  "title": "Protein metabolism and strength performance after bovine colostrum supplementation.",
+  "control": "Maltodextrin",
+  "wording": "20 g maltodextrin"
+ },
+ {
+  "pmid": "16825268",
+  "year": "2006",
+  "author": "Shing CM et al.",
+  "journal": "Br J Sports Med",
+  "title": "The influence of bovine colostrum supplementation on exercise performance in highly trained cyclists.",
+  "control": "Whey protein",
+  "wording": "10 g whey protein"
+ },
+ {
+  "pmid": "17095643",
+  "year": "2007",
+  "author": "Shing CM et al.",
+  "journal": "J Appl Physiol (1985)",
+  "title": "Effects of bovine colostrum supplementation on immune variables in highly trained cyclists.",
+  "control": "Whey protein",
+  "wording": "10 g whey protein concentrate"
+ },
+ {
+  "pmid": "20601740",
+  "year": "2010",
+  "author": "Crooks C et al.",
+  "journal": "Int J Sport Nutr Exerc Metab",
+  "title": "Effect of bovine colostrum supplementation on respiratory tract mucosal defenses in swimmers.",
+  "control": "Energy-matched (not named)",
+  "wording": "isocaloric placebo"
+ },
+ {
+  "pmid": "25068884",
+  "year": "2014",
+  "author": "Morrison SA et al.",
+  "journal": "Appl Physiol Nutr Metab",
+  "title": "Bovine colostrum, training status, and gastrointestinal permeability during exercise in the heat: a placebo-controlled double-blind study.",
+  "control": "Corn flour",
+  "wording": "corn flour"
+ },
+ {
+  "pmid": "24200515",
+  "year": "2014",
+  "author": "Jones AW et al.",
+  "journal": "Brain Behav Immun",
+  "title": "Effects of bovine colostrum supplementation on upper respiratory illness in active males.",
+  "control": "Energy-matched (not named)",
+  "wording": "isoenergetic/isomacronutrient placebo"
+ },
+ {
+  "pmid": "25727914",
+  "year": "2015",
+  "author": "Jones AW et al.",
+  "journal": "Scand J Med Sci Sports",
+  "title": "Influence of 4 weeks of bovine colostrum supplementation on neutrophil and mucosal immune responses to prolonged cycling.",
+  "control": "Energy-matched (not named)",
+  "wording": "isoenergetic/isomacronutrient placebo"
+ },
+ {
+  "pmid": "28397754",
+  "year": "2017",
+  "author": "Ha\u0142asa M et al.",
+  "journal": "Nutrients",
+  "title": "Oral Supplementation with Bovine Colostrum Decreases Intestinal Permeability and Stool Concentrations of Zonulin in Athletes.",
+  "control": "Whey protein",
+  "wording": "whey"
+ },
+ {
+  "pmid": "32987647",
+  "year": "2020",
+  "author": "Ha\u0142asa M et al.",
+  "journal": "Medicina (Kaunas)",
+  "title": "Post-Delivery Milking Delay Influence on the Effect of Oral Supplementation with Bovine Colostrum as Measured with Intestinal Permeability Test.",
+  "control": "Whey protein",
+  "wording": "whey"
+ },
+ {
+  "pmid": "37630816",
+  "year": "2023",
+  "author": "Ha\u0142asa M et al.",
+  "journal": "Nutrients",
+  "title": "Six Weeks of Supplementation with Bovine Colostrum Effectively Reduces URTIs Symptoms Frequency and Gravity for Up to 20 Weeks in Pre-School Children.",
+  "control": "Whey protein",
+  "wording": "dried whey"
+ },
+ {
+  "pmid": "38042695",
+  "year": "2024",
+  "author": "Gouhari F et al.",
+  "journal": "Injury",
+  "title": "Improved physical disability and nutritional status by bovine colostrum supplementation in adults with traumatic peri-trochanteric femoral fracture: A randomized, controlled, clinical trial.",
+  "control": "Whey protein",
+  "wording": "15 g whey protein, protein matched at 12 g"
+ },
+ {
+  "pmid": "42409313",
+  "year": "2026",
+  "author": "Oswal D et al.",
+  "journal": "Am J Clin Nutr",
+  "title": "Effect of fortified bovine colostrum on linear growth of children aged 9 to 36 mo: a community-based 3-arm randomized controlled trial in urban slums of Belagavi city, India.",
+  "control": "Milk powder",
+  "wording": "unfortified milk powder"
+ },
+ {
+  "pmid": "42249952",
+  "year": "2026",
+  "author": "Jones AW et al.",
+  "journal": "Eur J Nutr",
+  "title": "Effects of acute bovine colostrum supplementation on immune responses to prolonged cycling: a randomised crossover trial.",
+  "control": "Energy-matched (not named)",
+  "wording": "isoenergetic placebo"
+ }
+]
